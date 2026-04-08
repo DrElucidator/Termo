@@ -39,6 +39,7 @@ O projeto está dividido em quatro classes principais:
   - ShowHeader() → imprime o cabeçalho inicial.
   - ShowLetter() → mostra a palavra oculta com "_".
   - ShowLetters() → mostra a palavra com letras já descobertas em cores.
+  - ShowPreviousGuesses() → mostra as tentativas anteriores registradas
 
 ### Game
 - Contém a lógica principal do jogo.
