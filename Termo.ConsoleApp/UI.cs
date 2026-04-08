@@ -37,7 +37,7 @@ namespace Termo.ConsoleApp
             Console.WriteLine();
         }
 
-        public static void ShowPreviousGuesses(System.Collections.Generic.List<string> guesses, string SecretWord)
+        public static void ShowPreviousGuesses(List<string> guesses, string SecretWord)
         {
             if (guesses == null || guesses.Count == 0)
                 return;
